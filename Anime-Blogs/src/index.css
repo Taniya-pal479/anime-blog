@@ -1,0 +1,700 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: rgb(9, 8, 8);
+}
+
+body {
+  background-color: rgb(9, 8, 8);
+  color: white;
+  overflow-x: hidden;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  box-shadow: 0 4px 8px 0 rgba(255, 0, 0, 0.5);
+  padding: 20px 20px;
+  background-color: rgb(9, 8, 8);
+  margin-bottom: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+nav img {   
+  width: 40px;
+  border-radius: 50%;
+  box-shadow: 0 0 9px rgba(255, 0, 0, 1);
+  border: 2px solid red;
+}
+
+aside {
+  width: 200px;
+  height: 800px;
+  background-color: rgb(9, 8, 8);
+  box-shadow: 1px 0px 15px 1px rgba(255, 0, 0, 0.5);
+  margin: 20px 0 20px 0;
+  border-radius: 9px;
+  padding: 50px 10px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+aside p {
+  box-shadow: 1px 0px 15px 1px rgba(255, 0, 0, 0.5);
+  margin: 20px 0 20px 0;
+  border-radius: 9px;
+  padding: 10px;
+  color: red;
+}
+
+.loginBtn {
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: 2px solid red;
+  margin: 0 20px 0 0;
+  background-color: red;
+  transition: all 0.3s ease-in-out;
+  font-weight: 400;
+}
+
+.loginBtn:hover {
+  cursor: pointer;
+  background-color: black;
+  color: rgba(255, 0, 0, 1);
+  border-color: red;
+  transition: all 0.3s ease-in-out;
+}
+
+.profile {
+  position: relative;
+  display: inline-block;
+  height: 40px;
+}
+
+.dropdown {
+  position: absolute;
+  right: 0;
+  top: 50px;
+  width: 150px;
+  background-color: rgb(9, 8, 8);
+  box-shadow: 0 0 9px rgba(255, 0, 0, 1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 170px;
+  border-radius: 12px;
+  border: 2px solid red;
+  padding: 10px 0;
+}
+
+.dropdown p {
+  margin: 10px 0;
+  color: red;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  width: 100%;
+}
+
+.outerContainer {
+  background-image: url("https://images.unsplash.com/photo-1528360983277-13d401cdc186?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YW5pbWUlMjBiYWNrZ3JvdW5kfGVufDB8fDB8fHww");
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-size: cover;
+  height: 600px;
+  padding: 10px 60px;
+  background-position: center;
+}
+
+.outerContainer h1,
+p {
+  background: none;
+  background-color: rgba(240, 248, 255, 0);
+}
+.outerContainer h1 {
+  color: rgb(9, 8, 8);
+  font-size: 3rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.Recentpost {
+  width: 100%;
+  height: 600px;
+  align-items: center;
+  color: brown;
+  background-color: black;
+}
+
+.postList {
+  width: 100%;
+  margin: 50px 0px;
+  height: 500px;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 -20px 30px rgb(232 16 16 / 30%);
+  background-color: black;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.postCard {
+  margin: 10px;
+  background-color: black;
+
+  border-radius: 9px;
+  box-shadow: 0px 6px 6px hsla(0, 89%, 52%, 0.3);
+}
+
+.Recentpost h2 {
+  margin: 50px;
+}
+
+.postCard img {
+  width: 100%;
+  object-fit: cover;
+  height: 200px;
+}
+.postCard h3 {
+  font-size: 1.5rem;
+  /* font-size: medium; */
+  margin: 5px 5px;
+  background-color: #ffffff00;
+}
+.postCard button {
+  margin: 5px 5px 1px 5px;
+  border: 1px solid red;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  padding: 5px 10px;
+  color: red;
+}
+.postCard button:hover {
+  cursor: pointer;
+  box-shadow: 0px 6px 6px hsla(0, 89%, 52%, 0.3);
+  background-color: rgba(246, 7, 7, 0.545);
+  color: black;
+  font-weight: 400;
+  border: none;
+}
+
+.post {
+  width: 100%;
+}
+
+.postContainer {
+  display: flex;
+}
+.postContainer img {
+  width: 500px;
+  border-radius: 19px;
+  margin: 10px 20px;
+  height: 700px;
+}
+article {
+  padding: 80px 30px 10px;
+}
+
+article h2,
+p {
+  color: red;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+article h2 {
+  font-size: 2.5rem;
+  width: 500px;
+}
+article p {
+  font-size: 1.3rem;
+}
+.postContain {
+  color: red;
+  padding: 20px 40px;
+}
+
+.commentbox {
+  margin: 20px 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.commentbox h2,
+p {
+  margin-top: 20px;
+  color: red;
+}
+input {
+  padding: 20px 20px;
+  width: 600px;
+  height: 120px;
+  border: 2px solid red;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.red-line-hr {
+  margin-top: 20px;
+
+  height: 2px;
+  background-color: red;
+  border: none;
+  width: 70%;
+}
+
+.comment {
+  margin: 20px;
+  width: 400px;
+  height: 70px;
+  border: 1px solid rgba(255, 0, 0, 0.686);
+  border-radius: 9px;
+  background-color: rgba(204, 83, 83, 0.125);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  margin: 20px 45px;
+}
+.comment img {
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
+  object-fit: cover;
+  margin: 5px;
+}
+
+.commentline {
+  margin: 0%;
+  padding: 0%;
+}
+.line {
+  margin: 0%;
+  background-color: #ffffff00;
+  padding: 0%;
+}
+.comContent {
+  margin: 0%;
+  background-color: #ffffff00;
+  padding: 0%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+/* Dashboard style*/
+.dashboard {
+  width: 100%;
+
+  background-image: url("./assets/Images/ChatGPT\ Image\ Nov\ 23\,\ 2025\,\ 06_09_30\ PM.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: 30px 30px;
+}
+.dashboard h2 {
+  color: red;
+  background-color: rgba(240, 248, 255, 0.015);
+}
+
+.admin-layout {
+  display: flex;
+  height: 100vh;
+}
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.outlet-wrapper {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.adminData {
+  width: 300px;
+  height: 250px;
+  background-color: #a52a2a45;
+  border: 2px solid red;
+  border-radius: 20px;
+  padding: 15px 10px;
+}
+.Admin {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+  align-items: center;
+  padding: 50px 30px;
+  background-color: #ffffff00;
+  flex-wrap: wrap;
+  width: calc(100%-200px);
+  margin-left: 200px;
+}
+.adminData p {
+  padding: 50px;
+  font-size: 30px;
+  color: black;
+  font-weight: 700;
+}
+.adminData h3 {
+  background-color: rgba(255, 235, 205, 0.008);
+  color: black;
+  font-weight: 700;
+}
+
+/*AddPost Styling*/
+.addPostCon {
+  width: calc(100%-200px);
+  background-color: rgba(109, 13, 6, 0.855);
+  height: 100vh;
+  padding: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./assets/Images/ChatGPT\ Image\ Nov\ 23\,\ 2025\,\ 06_09_30\ PM.png");
+}
+.postDoc {
+  width: 600px;
+  background-color: rgba(22, 22, 22, 0.764);
+  padding: 0px 50px 50px 50px;
+  margin: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  border: 2px solid red;
+  border-radius: 5px;
+}
+.postDoc label {
+  background-color: rgba(240, 248, 255, 0);
+  color: red;
+  font-size: larger;
+  margin: 10px;
+}
+.imgInput {
+  background-color: rgba(240, 248, 255, 0);
+  display: flex;
+  flex-direction: column;
+}
+.imgInput input {
+  width: 300px;
+  height: 50px;
+  border-bottom-left-radius: 0px;
+  border-top-left-radius: 0;
+}
+.titleInput {
+  background-color: rgba(240, 248, 255, 0);
+  display: flex;
+  flex-direction: column;
+}
+.titleInput input {
+  width: 400px;
+  height: 70px;
+}
+.DesInput {
+  background-color: rgba(240, 248, 255, 0);
+  display: flex;
+  flex-direction: column;
+}
+select {
+  width: 100px;
+  height: 50px;
+  /* border-radius: 10px; */
+  border-top: 2px solid red;
+  /* border: 2px solid red; */
+  border-bottom: 2px solid red;
+  border-left: 2px solid red;
+  border-bottom-left-radius: 10px;
+  /* border-bottom-right-radius: 10px; */
+  border-top-left-radius: 10px;
+  color: red;
+}
+.selectbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+textarea {
+  width: 400px;
+  height: 100px;
+  border-radius: 10px;
+  border: 2px solid red;
+}
+.submit {
+  margin-top: 20px;
+  padding: 10px 30px;
+  border: none;
+  background-color: red;
+  border-radius: 10px;
+  font-weight: 500;
+}
+/*All User Styling*/
+.users {
+  background-color: black;
+  width: 100%;
+  height: 100vh;
+  padding: 30px 0px;
+}
+
+.users h2 {
+  color: rgb(243, 6, 6);
+}
+.userTable {
+  margin: 20px 5px;
+  padding: 20px 2px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #111; /* Pure dark */
+  color: #fff;
+  font-size: 16px;
+}
+th {
+  text-align: inherit;
+  text-align: -webkit-match-parent;
+  background-color: #82515133;
+  padding: 20px;
+  /* border-radius: 10px; */
+  margin: 50px;
+}
+thead tr {
+  background-color: #c62828; /* dark red */
+}
+
+thead th {
+  padding: 12px 15px;
+  text-align: left;
+  font-weight: bold;
+  color: #fff;
+}
+
+tbody tr {
+  border: 1px solid rgba(244, 16, 16, 0.948);
+  padding-top: 20px;
+  padding-bottom: 20px;
+  margin: 10px;
+}
+
+tbody td {
+  padding: 12px 15px;
+  color: #ddd;
+}
+
+/* Hover effect */
+tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Action column style */
+.action-btn {
+  border: 2px solid red;
+  color: #020101;
+  font-size: small;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 5px;
+  background-color: #c62828;
+}
+.action-btn:hover {
+  color: #ff7777;
+  background-color: #020101;
+}
+
+/*All Post Styling*/
+
+.allpost {
+  width: calc(100%-200px);
+  background-color: rgba(109, 13, 6, 0.855);
+  height: 100vh;
+  padding: 50px;
+  display: flex;
+
+  background-image: url("./assets/Images/ChatGPT\ Image\ Nov\ 23\,\ 2025\,\ 06_09_30\ PM.png");
+}
+
+ 
+/*Login page*/
+.LoginCon {
+  width: 100%;
+  height: 100vh;
+  padding: 200px;
+}
+.loginImg {
+  width: 500px;
+  height: 500px;
+  object-fit: cover;
+  object-position: left;
+}
+.loginInput > input {
+  padding: 20px 20px;
+  width: 300px;
+  height: 10px;
+  /* height: 120px; */
+  border: 2px solid red;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  color: white;
+}
+.loginInput {
+  padding-top: 150px;
+  padding-left: 80px;
+}
+.LoginPage {
+  width: 998px;
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0px 0px 20px rgba(244, 3, 3, 0.3);
+}
+.login {
+  margin-top: 10px;
+  padding: 10px 30px;
+  border: none;
+  background-color: red;
+  border-radius: 10px;
+  font-weight: 500;
+  display: block;
+}
+
+/* --- Navbar Styling --- */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  background-color: rgb(9, 8, 8);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5%;
+  box-shadow: 0 2px 15px rgba(255, 0, 0, 0.4);
+  z-index: 1000;
+}
+
+.logo-section {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.jp-text {
+  color: red;
+  font-size: 18px;
+  font-style: italic;
+}
+
+/* --- Hamburger Menu Icon --- */
+.menu-icon {
+  display: none; /* Desktop pe hidden */
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.menu-icon span {
+  width: 25px;
+  height: 3px;
+  background-color: red;
+  border-radius: 2px;
+}
+
+/* --- Profile & Dropdown --- */
+.profile {
+  position: relative;
+  cursor: pointer;
+}
+
+.avatar-wrapper img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 2px solid red;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.avatar-wrapper img:hover {
+  box-shadow: 0 0 15px red;
+}
+
+.dropdown {
+  position: absolute;
+  top: 55px;
+  right: 0;
+  width: 180px;
+  background-color: rgb(15, 15, 15);
+  border: 1px solid red;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.8);
+  animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdown p {
+  padding: 10px;
+  color: #ddd;
+  font-size: 14px;
+  transition: 0.2s;
+  border-radius: 5px;
+  margin: 0 !important; /* Reset margin */
+}
+
+.dropdown p:hover {
+  background-color: red;
+  color: white;
+}
+
+.user-name {
+  font-weight: bold;
+  color: red !important;
+  text-align: center;
+}
+
+.logout-text {
+  border-top: 1px solid #333;
+  margin-top: 5px !important;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 768px) {
+  .menu-icon {
+    display: flex; /* Mobile pe dikhega */
+  }
+
+  .jp-text {
+    display: none; /* Phone pe sirf Burogu dikhega */
+  }
+
+  .dropdown {
+    right: -10px;
+    width: 150px;
+  }
+}
